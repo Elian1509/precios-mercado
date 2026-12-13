@@ -1,0 +1,19 @@
+# --- Python environment ---
+# Virtual environment: can be recreated with requirements.txt
+.venv/
+
+# --- Python cache ---
+# Bytecode Python generates automatically when running scripts
+__pycache__/
+*.pyc
+
+# --- Secrets ---
+# Tokens and passwords (e.g. Telegram bot token in Phase 5). NEVER commit these.
+.env
+
+# --- Editor ---
+# Personal VS Code settings
+.vscode/
+
+# --- Tests ---
+.pytest_cache/
